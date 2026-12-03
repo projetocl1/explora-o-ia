@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Segredos e dados pessoais: este repositório é PÚBLICO, nada disto entra
+.env
+.env.*
+*.key
+*.pem
+secrets/
+privado/
+dados_privados/
+carteira*
+posicoes*

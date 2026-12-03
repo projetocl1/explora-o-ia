@@ -24,5 +24,9 @@ Projeto pessoal para aprender IA e criar sistemas autónomos úteis. O utilizado
 - Registar no fim de cada sessão o que mudou e qual é o próximo passo.
 
 ## Estrutura
-- `.github/workflows/` — automações (ver `teste-claude.yml`).
-- `README.md` — visão geral.
+- `.github/workflows/` — automações (`teste-claude.yml`, `testes.yml`; ambas só de arranque manual).
+- `.devcontainer/` — ambiente Codespaces (Linux com Python).
+- `A-acompanhar/`, `B-laboratorio/`, `C-cruzamento/` — código de cada vertente do projeto bolsa. Os textos vivem no projeto Claude.
+- `comum/` — código partilhado. `tests/` — testes (`pytest`).
+- `README.md` — visão geral e como abrir o Codespaces.
+- Este repositório é **público**: nada pessoal, nenhuma chave.
