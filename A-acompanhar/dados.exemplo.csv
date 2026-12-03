@@ -1,0 +1,9 @@
+ativo,descricao,valor,fonte,data
+EXEMPLO-A,variação semanal,+2.1% (DADO INVENTADO),exemplo inventado,2026-12-01
+EXEMPLO-A,próximos resultados,2026-12-10 (DADO INVENTADO),exemplo inventado,2026-12-02
+EXEMPLO-B,variação semanal,-0.8% (DADO INVENTADO),exemplo inventado,2026-12-01
+EXEMPLO-B,dividendo anunciado,0.05 por ação (DADO INVENTADO),exemplo inventado,2026-11-30
+EXEMPLO-C,variação semanal,+5.4% (DADO INVENTADO),exemplo inventado,2026-12-01
+EXEMPLO-C,volume vs média 20 dias,2.3x (DADO INVENTADO),exemplo inventado,2026-12-02
+EXEMPLO-D,variação semanal,+0.3% (DADO INVENTADO),,2026-12-01
+EXEMPLO-D,notícia,sem data (DADO INVENTADO),exemplo inventado,
