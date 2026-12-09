@@ -6,8 +6,10 @@ Repositório do **mundo 1 (Bolsa)** do projeto Exploração IA: aprender IA e co
 
 > Repositório **público**. Nunca entra aqui: chaves, palavras-passe ou dados pessoais.
 
-## Pastas
+## Pastas e ficheiros
 - `docs/decisoes/` — decisões técnicas, uma por ficheiro.
+- `supabase/estrutura.sql` — a estrutura completa da base, para a recriar do zero.
+- `supabase/assinatura.sql` — consulta que confirma que a base e o ficheiro coincidem.
 - `supabase/migracoes/` — mudanças à base de dados, por ordem.
 - `.devcontainer/` — receita do Codespaces (um Linux com Python no browser).
 
