@@ -1,18 +1,15 @@
 # 0001 — Recomeçar de uma base neutra
 
 **Data:** 2026-12-09 · **Estado:** aceite
+**Decisão de sistema:** no Registo de decisões (Claude), linha «Base neutra». Esta nota guarda só o lado técnico.
 
 ## Contexto
-O sistema acumulou ativos, estratégias, subprojetos e automações antes de os fundamentos estarem fechados.
+O repositório e a base da Bolsa acumularam código, tabelas e agendamentos específicos antes de os fundamentos estarem fechados.
 
 ## Decisão
-Limpeza definitiva de tudo o que tinha carácter individual. Ficam só:
-- ferramentas e ligações (Claude, Supabase, GitHub, Docs e artefactos, conectores);
-- princípios, fundamentos e o ponto de referência dos mais eficientes;
-- duas bases Supabase com estrutura genérica e vazia: **Bolsa** e **A definir**.
-
-Removido: código e workflows da bolsa neste repositório; no Supabase, tabelas de ativos, preços, notícias, eventos, hipóteses, registos de recolha e uso, os 2 agendamentos e as suas funções.
+- Repositório: removidos o código, os testes e os workflows. Ficam `docs/decisoes/`, `supabase/` e `.devcontainer/`.
+- Base da Bolsa: removidas as tabelas específicas, os 2 agendamentos e as suas funções (`supabase/migracoes/20261209_limpeza_base_neutra.sql`).
 
 ## Consequências
-- Tudo o que for específico volta a ser decidido mais tarde, com mais critério.
 - O histórico do Git ainda guarda o código antigo; os dados apagados no Supabase não voltam.
+- A estrutura que ficou está em `supabase/estrutura.sql` (nota 0002).
