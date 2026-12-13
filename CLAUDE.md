@@ -35,4 +35,5 @@ Estado: base neutra. Estrutura, projetos e automações ainda por definir.
 - `supabase/estrutura.sql` — a estrutura completa da base, para a recriar do zero.
 - `supabase/assinatura.sql` — consulta que confirma que a base e o ficheiro coincidem.
 - `supabase/migracoes/` — histórico das mudanças à base de dados.
+- `supabase/funcoes/` — código das funções do Supabase (o Supabase corre, o GitHub guarda).
 - `.devcontainer/` — ambiente Codespaces (Linux com Python).
