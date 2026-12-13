@@ -23,7 +23,7 @@ As ligações ao Claude (Alpha Vantage, FMP) põem cada linha de preço no conte
 - FMP (com a chave já no Supabase): o plano da conta só dá preços de **4 das 40** ações do estudo (ABBV, JNJ, MRNA, PFE) e recusa as datas de resultados (erro 402). Ficaram gravados 5 anos dessas 4 ações em `registos`.
 
 ## Consequências
-- A FMP grátis não chega para o estudo. Preços passam para a Tiingo: função `recolha-tiingo` publicada e fonte `tiingo_precos_estudo_eventos` criada; espera o segredo `TIINGO_API_KEY` no Supabase.
+- A FMP grátis não chega para o estudo. Preços passam para a Tiingo: função `recolha-tiingo` publicada e fonte `tiingo_precos_estudo_eventos` criada; segredo `TIINGO_API_KEY` guardado no Supabase. Carga de 2026-12-13: 40 de 40 ações, 46 875 dias (2021-12 a 2026-12), incluindo as compradas (BLUE, HZNP, IMGN, KRTX, SGEN) até à data em que saíram da bolsa.
 - Datas de resultados: 913 datas (8-K com o item 2.02) das 40 empresas, 2021-06 a 2026-12, em `agenda` (tipo `resultados`, fonte `sec`), com a hora de entrada na SEC. Programa: `ferramentas/sec_resultados.py`.
 - Palavras-chave (pesquisa de texto da SEC, `efts.sec.gov`): 703 relatórios 8-K com «PDUFA», «topline» ou «complete response letter». A maioria são comunicados de resultados. Programa: `ferramentas/sec_palavras.py`. Ainda não gravados: o valor está nas datas de decisão escritas dentro dos textos, a extrair a seguir.
 - Limite: os resultados de ensaios muitas vezes não saem em 8-K (a Moderna não entregou nenhum 8-K no dia do ensaio de fase 3, 19-08-2026). Para isso são precisos os comunicados de imprensa.
