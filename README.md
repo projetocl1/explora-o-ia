@@ -12,6 +12,7 @@ Repositório do **mundo 1 (Bolsa)** do projeto Exploração IA: aprender IA e co
 - `supabase/assinatura.sql` — consulta que confirma que a base e o ficheiro coincidem.
 - `supabase/migracoes/` — mudanças à base de dados, por ordem.
 - `supabase/funcoes/` — código das funções do Supabase (ex.: recolha de preços).
+- `ferramentas/` — programas pequenos de recolha corridos à mão (ex.: datas da SEC).
 - `.devcontainer/` — receita do Codespaces (um Linux com Python no browser).
 
 ## Regras
