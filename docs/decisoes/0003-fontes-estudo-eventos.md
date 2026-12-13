@@ -20,9 +20,10 @@ As ligações ao Claude (Alpha Vantage, FMP) põem cada linha de preço no conte
 - SEC: responde com um nome de cliente genérico, sem email. Confirmou que a IBM não publicou nada entre 19 nov e 11 dez de 2026.
 - FRED: o índice S&P 500 diário dos últimos 10 anos descarrega sem chave.
 - GDELT: a pesquisa simples (`api.gdeltproject.org`) recusa os pedidos (limite de 1 pedido a cada 5 segundos, que parece contar para todo o endereço partilhado). Os ficheiros grandes funcionam.
-- FMP: a função responde «falta o segredo FMP_API_KEY». Falta guardar a chave nos segredos do Supabase.
+- FMP (com a chave já no Supabase): o plano da conta só dá preços de **4 das 40** ações do estudo (ABBV, JNJ, MRNA, PFE) e recusa as datas de resultados (erro 402). Ficaram gravados 5 anos dessas 4 ações em `registos`.
 
 ## Consequências
-- Nada é recolhido até a chave FMP estar nos segredos do Supabase.
+- A FMP grátis não chega para o estudo. Próxima fonte de preços proposta: Tiingo, com a chave também nos segredos do Supabase.
+- Datas de resultados: tirar da SEC (relatórios 8-K com o item 2.02, que anunciam resultados), sem chave.
 - A lista de empresas atual deixa de fora as que faliram ou foram compradas (viés de sobrevivência). O estudo preparado inclui algumas compradas (HZNP, IMGN, KRTX, SGEN) para o reduzir, se a FMP tiver os seus dados.
 - A função aceita pedidos de quem tiver a chave pública (anon) do projeto. Melhorar depois: exigir que `fontes.ativo` seja verdadeiro ou um segredo próprio no pedido.
