@@ -37,4 +37,5 @@ Estado: base neutra. Estrutura, projetos e automações ainda por definir.
 - `supabase/migracoes/` — histórico das mudanças à base de dados.
 - `supabase/funcoes/` — código das funções do Supabase (o Supabase corre, o GitHub guarda).
 - `ferramentas/` — programas pequenos de recolha corridos à mão (ex.: datas da SEC).
+- `analises/` — consultas SQL dos testes, para repetir os resultados (os veredictos vivem em `notas` no Supabase).
 - `.devcontainer/` — ambiente Codespaces (Linux com Python).

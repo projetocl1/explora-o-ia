@@ -13,6 +13,7 @@ Repositório do **mundo 1 (Bolsa)** do projeto Exploração IA: aprender IA e co
 - `supabase/migracoes/` — mudanças à base de dados, por ordem.
 - `supabase/funcoes/` — código das funções do Supabase (ex.: recolha de preços).
 - `ferramentas/` — programas pequenos de recolha corridos à mão (ex.: datas da SEC).
+- `analises/` — consultas SQL dos testes, para repetir os resultados (os veredictos vivem em `notas` no Supabase).
 - `.devcontainer/` — receita do Codespaces (um Linux com Python no browser).
 
 ## Regras
